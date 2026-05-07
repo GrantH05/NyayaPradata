@@ -1,4 +1,4 @@
-# NyayaPradata / NyayaSetu 
+# NyayaPradata
 
 An AI-powered Court Judgment Intelligence & Compliance Tracking System built for CCMS (Court Case Monitoring System).
 
@@ -61,14 +61,7 @@ Each directive includes:
 - View all users
 - Filter directives by user/status
 - Approve / reject directives
-- Raise high-priority tickets
 - Create new users (admin/user roles)
-
----
-
-### Ticket System
-- Pending directives can be escalated as tickets
-- Admin prioritizes urgent compliance actions
 
 ---
 
@@ -141,7 +134,7 @@ Database → MongoDB Atlas
 - Admin-only critical actions
 
 ## Future Improvements
-- JWT authentication
+- Ticket system with priority queues
 - Real-time notifications
 - PDF highlighting UI
 - Multi-department workflows
